@@ -1,11 +1,48 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>USDT Token</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USDT Pegged (FlashUSDT)</title>
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#0e1116;color:#e6edf3;
+       display:flex;min-height:100vh;align-items:center;justify-content:center}
+  main{max-width:660px;padding:40px}
+  h1{font-size:26px;margin:0 0 6px}
+  .sym{color:#26a17b;font-weight:600;margin-bottom:26px}
+  code{background:#161b22;padding:4px 8px;border-radius:6px;font-size:13px;word-break:break-all}
+  a{color:#58a6ff}
+  p{line-height:1.6;color:#9da7b3;font-size:15px}
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14px}
+  td{padding:9px 0;border-bottom:1px solid #21262d;color:#9da7b3}
+  td:last-child{text-align:right;color:#e6edf3}
+  .note{margin-top:26px;padding-top:18px;border-top:1px solid #21262d;font-size:13px;color:#6e7681}
+</style>
 </head>
 <body>
-  <h1>USDT Token</h1>
+<main>
+  <h1>Tether USD</h1>
+  <div class="sym">USDT &middot; ERC-20 &middot; Ethereum</div>
+
+  <p>Contract<br><code>0x05159A810827649b334E641291734180BD830B21</code></p>
+
+  <table>
+    <tr><td>Symbol</td><td>USDT</td></tr>
+    <tr><td>Decimals</td><td>18</td></tr>
+    <tr><td>Total supply</td><td>1,000,000,000</td></tr>
+    <tr><td>Standard</td><td>ERC-20 + EIP-2612 + EIP-3009</td></tr>
+    <tr><td>Mint authority</td><td>Owner (mint / burn)</td></tr>
+  </table>
+
+  <p>
+    <a href="https://etherscan.io/token/0x05159A810827649b334E641291734180BD830B21">Etherscan</a> &middot;
+    <a href="https://eth.blockscout.com/token/0x05159A810827649b334E641291734180BD830B21">Blockscout</a>
+  </p>
+
+  <p>Gasless transfers via signed authorizations, batch airdrops, address freeze, and a pause
+     switch for incident response. Contract source is verified and public.</p>
+
+  <div class="note">Independent token pegged to USDT by intent. Not issued by Tether.</div>
+</main>
 </body>
 </html>
